@@ -1,16 +1,16 @@
 {
-    "version": "0.2.2",
+    "version": "0.3.0",
     "description": "Lightweight container runtime with the Docker Engine API, running on WSL 2",
     "homepage": "https://runkiri.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/libracoder/kiri/releases/download/v0.2.2/Kiri-0.2.2-x86_64.msi",
-            "hash": "647128f8ca4831020da683f4301f16238d3417bc01519def687073e036271ca8"
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.msi",
+            "hash": "54a4908b9d8818cf6d5c6d9d4e4574513bf67e04463794c4587c68d6a83c5de7"
         },
         "arm64": {
-            "url": "https://github.com/libracoder/kiri/releases/download/v0.2.2/Kiri-0.2.2-arm64.msi",
-            "hash": "6f759006c63a8be1d370b234062bf496b2799560a8f23c10f60eeaff2320dcd7"
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-arm64.msi",
+            "hash": "ea0429774511c8076e73836203a08db44ea03c6a850482b2e54298b4aa4b0451"
         }
     },
     "extract_dir": "LocalApp\\Kiri",
