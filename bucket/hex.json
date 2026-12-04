@@ -1,5 +1,5 @@
 {
-    "version": "3.5.2",
+    "version": "3.6.0",
     "description": "Local voice dictation with on-device speech recognition",
     "homepage": "https://anoma.ly/hex/",
     "license": "MIT",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/hex/releases/download/v3.5.2/hex-3.5.2-windows-x64.exe#/hex.exe",
-            "hash": "74ec6b4ee62f272198864d469d8af772de5f68a2e873639320c1321eac85db60"
+            "url": "https://github.com/anomalyco/hex/releases/download/v3.6.0/hex-3.6.0-windows-x64.exe#/hex.exe",
+            "hash": "3ef8681cfcb5add6a1b9ce205d782209cc80f64e7d8ca3121c1f2c20262ddd27"
         },
         "arm64": {
-            "url": "https://github.com/anomalyco/hex/releases/download/v3.5.2/hex-3.5.2-windows-arm64.exe#/hex.exe",
-            "hash": "23fb54e659b341ae51bf71305d7fb7d967a7d66d1549604520a7aed01918f5cc"
+            "url": "https://github.com/anomalyco/hex/releases/download/v3.6.0/hex-3.6.0-windows-arm64.exe#/hex.exe",
+            "hash": "d4c908161a6f8d3cc5c12eb65b53075484a5cc4098093d3934d15350437d882d"
         }
     },
     "bin": "hex.exe",
