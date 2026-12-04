@@ -1,12 +1,12 @@
 {
-    "version": "1.4.1",
+    "version": "1.5.0",
     "description": "Feature-rich, native desktop YouTube Music client",
     "homepage": "https://simohypers.github.io/limusic/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SimoHypers/limusic/releases/download/v1.4.1/limusic_1.4.1_x64-setup.exe#/dl.7z",
-            "hash": "6c58b88da72911254f8f2ab0e5fec3a71a04f01c56f35cbc2981605349a624bc"
+            "url": "https://github.com/SimoHypers/limusic/releases/download/v1.5.0/limusic_1.5.0_x64-setup.exe#/dl.7z",
+            "hash": "b44b5a1f55faf8d73d54aa58d16f8c6d229d5fa361daefd0c0b0f3eef0a02ade"
         }
     },
     "pre_install": [
