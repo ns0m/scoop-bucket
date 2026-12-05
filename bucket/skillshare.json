@@ -1,0 +1,30 @@
+{
+    "version": "0.37.1",
+    "description": "Sync skills, agents, MCP servers and plugins to all your AI CLI tools with one command.",
+    "homepage": "https://skillshare.runkids.cc",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/runkids/skillshare/releases/download/v0.37.1/skillshare_0.37.1_windows_amd64.zip",
+            "hash": "47246f8c916bd62d13bfd54b465d0a483a998544df85ff8e61651a22c35da090"
+        },
+        "arm64": {
+            "url": "https://github.com/runkids/skillshare/releases/download/v0.37.1/skillshare_0.37.1_windows_arm64.zip",
+            "hash": "06ce98ead04ccde52a9d20bde555bf8abcad97d1dc5108e6b27229134e85ad07"
+        }
+    },
+    "bin": "skillshare.exe",
+    "checkver": {
+        "github": "https://github.com/runkids/skillshare"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/runkids/skillshare/releases/download/v$version/skillshare_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/runkids/skillshare/releases/download/v$version/skillshare_$version_windows_arm64.zip"
+            }
+        }
+    }
+}
