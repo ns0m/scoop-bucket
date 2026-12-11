@@ -1,10 +1,10 @@
 {
-    "version": "0.1.5-pre.20261126.d875be6bf",
+    "version": "0.1.5-pre.20261210.10526e590",
     "description": "Safe, private runtime for fleets of autonomous AI agents (native Windows build)",
     "homepage": "https://docs.nvidia.com/openshell/",
     "license": "Apache-2.0",
-    "url": "https://github.com/ns0m/openshell-windows/releases/download/0.1.5-pre.20261126.d875be6bf/openshell-windows-x64.zip",
-    "hash": "44eaa1f4031f473e04abed7a5434b51b03574a996171d6c857f5d172ec187696",
+    "url": "https://github.com/ns0m/openshell-windows/releases/download/0.1.5-pre.20261210.10526e590/openshell-windows-x64.zip",
+    "hash": "3d8d439063bbf07221feab60d36c1fce96929e2f51b47d1ad08b26fe5fbd4a63",
     "depends": "mxc",
     "bin": [
         "openshell.exe",
