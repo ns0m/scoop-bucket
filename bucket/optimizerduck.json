@@ -1,7 +1,7 @@
 {
     "version": "2.30.0",
     "description": "Free, open-source Windows optimization tool focused on performance, privacy, and simplicity.",
-    "homepage": "https://optimizerduck.vercel.app/",
+    "homepage": "https://optimizerduck.app",
     "license": "GPL-3.0-only",
     "notes": "Applies tweaks that need administrator rights, so Windows prompts for elevation. Create a system restore point before changing anything.",
     "architecture": {
