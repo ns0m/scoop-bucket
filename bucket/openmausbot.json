@@ -1,12 +1,12 @@
 {
-    "version": "0.1.205",
+    "version": "0.1.206",
     "description": "Open-source Grok Bot alternative: a local-first chat app running a team of AI agents, each with its own computer.",
     "homepage": "https://mausbot.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.205/OpenMausBot-setup.exe#/dl.7z",
-            "hash": "d86624160f3056247898211674d9a42c432fdb8cd8d66ff6f9b31eb2eb8bbbb4"
+            "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.206/OpenMausBot-setup.exe#/dl.7z",
+            "hash": "dcbed07c732ab86b511e067bdca554d80db6d878c681e47fcd73ee5a925de3ee"
         }
     },
     "pre_install": [
