@@ -1,0 +1,32 @@
+{
+    "version": "0.8.0",
+    "description": "Agent harness for learning difficult things",
+    "homepage": "https://learnharness.ai",
+    "license": "AGPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/amosblomqvist/learnharness/releases/download/v0.8.0/LearnHarness-0.8.0-x64-setup.exe#/dl.7z",
+            "hash": "f94857389c49ec12ce06806541362419cf20bc625a71e1dd929796390a0fb9af"
+        }
+    },
+    "pre_install": [
+        "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
+        "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Recurse -Force -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "LearnHarness.exe",
+            "LearnHarness"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/amosblomqvist/learnharness"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/amosblomqvist/learnharness/releases/download/v$version/LearnHarness-$version-x64-setup.exe#/dl.7z"
+            }
+        }
+    }
+}
