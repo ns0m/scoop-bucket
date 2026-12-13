@@ -1,13 +1,13 @@
 {
-    "version": "0.6.3",
+    "version": "0.7.0",
     "description": "Open-source screen recorder and Loom alternative",
     "homepage": "https://cap.so",
     "license": "AGPL-3.0-only|MIT",
     "notes": "Run 'scoop update cap' rather than 'cap update' to keep the Scoop-managed install current.",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.crabnebula.app/asset/01M76BCTEPV9EXZ6HTEV815B0P#/dl.7z",
-            "hash": "2b24ee786e65925138b141aff5b05fff3e375e92a91ab95be8d952e96d92f1ec"
+            "url": "https://cdn.crabnebula.app/asset/01M9P9SGZNZWV6ZDE616C1B4AB#/dl.7z",
+            "hash": "f59c05a9e8953b231ce0394189970c1f7dcfeca743f231ce51dd8293a901e3fc"
         }
     },
     "pre_install": [
