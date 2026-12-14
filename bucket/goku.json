@@ -2,6 +2,7 @@
     "version": "0.8.0",
     "description": "Local AWS emulator with 90+ AWS-compatible services and a web console",
     "homepage": "https://tanuj24.github.io/goku",
+    "license": "Freeware",
     "notes": "Goku runs its services in Docker Desktop Linux containers, so Docker Desktop must be installed and running.",
     "architecture": {
         "64bit": {
