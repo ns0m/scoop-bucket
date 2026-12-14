@@ -1,0 +1,30 @@
+{
+    "version": "1.33.4",
+    "description": "Go SDK and model server for hardware-accelerated local inference with llama.cpp, whisper.cpp and stable-diffusion.cpp",
+    "homepage": "https://www.kronkai.com",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ardanlabs/kronk/releases/download/v1.33.4/kronk_1.33.4_windows_amd64.zip",
+            "hash": "e979efe6f8fe60ede5fdb2c255dd398c6f7118fbf65a4594635f0e1622fc0757"
+        },
+        "arm64": {
+            "url": "https://github.com/ardanlabs/kronk/releases/download/v1.33.4/kronk_1.33.4_windows_arm64.zip",
+            "hash": "759180a3c3f28f0cbd4c60eabb2b7ebc6b48affb7ba6b85f588268a747103279"
+        }
+    },
+    "bin": "kronk.exe",
+    "checkver": {
+        "github": "https://github.com/ardanlabs/kronk"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ardanlabs/kronk/releases/download/v$version/kronk_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/ardanlabs/kronk/releases/download/v$version/kronk_$version_windows_arm64.zip"
+            }
+        }
+    }
+}
