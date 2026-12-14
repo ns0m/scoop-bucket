@@ -1,0 +1,30 @@
+{
+    "version": "0.8.0",
+    "description": "Local AWS emulator with 90+ AWS-compatible services and a web console",
+    "homepage": "https://tanuj24.github.io/goku",
+    "notes": "Goku runs its services in Docker Desktop Linux containers, so Docker Desktop must be installed and running.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/tanuj24/goku/releases/download/v0.8.0/goku_windows_amd64.exe#/goku.exe",
+            "hash": "206d0bb64e7b3cf7ae50f0167aaf82a875a058ce30a372952f181bedd65b0777"
+        },
+        "arm64": {
+            "url": "https://github.com/tanuj24/goku/releases/download/v0.8.0/goku_windows_arm64.exe#/goku.exe",
+            "hash": "7f062c4677da51f04af4be2f9a4486287d539f330bef28f98456ea967e7c8613"
+        }
+    },
+    "bin": "goku.exe",
+    "checkver": {
+        "github": "https://github.com/tanuj24/goku"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/tanuj24/goku/releases/download/v$version/goku_windows_amd64.exe#/goku.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/tanuj24/goku/releases/download/v$version/goku_windows_arm64.exe#/goku.exe"
+            }
+        }
+    }
+}
