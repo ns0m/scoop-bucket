@@ -1,12 +1,12 @@
 {
-    "version": "0.32.0",
+    "version": "0.34.0",
     "description": "Self-hosted alternative to Grok Bot: persistent AI teammates with their own memory, routines and computer, on your own model and sandbox.",
     "homepage": "https://rakazo.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/elie222/rakazo/releases/download/v0.32.0/Rakazo-Setup-0.32.0.exe#/dl.7z",
-            "hash": "77cff5d79800bb48fa82d90f37f5da70ba49f56b5ecc83882fda93dffd93b891"
+            "url": "https://github.com/elie222/rakazo/releases/download/v0.34.0/Rakazo-Setup-0.34.0.exe#/dl.7z",
+            "hash": "e7a22e0d13c8317e72b7a73d4046e52b4dad3dc335edb60f29ce1bb271675e53"
         }
     },
     "pre_install": [
