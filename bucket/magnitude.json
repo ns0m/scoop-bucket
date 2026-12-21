@@ -1,0 +1,45 @@
+{
+    "version": "0.3.47",
+    "description": "Desktop app for the Magnitude inference engine that spreads models across your GPU, RAM, and SSD",
+    "homepage": "https://magnitude.dev",
+    "license": "Apache-2.0",
+    "notes": "Desktop app; install instead of the CLI-only 'magnitude-cli' package, not alongside it.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.47/magnitude-desktop-windows-x64-0.3.47.exe#/dl.7z",
+            "hash": "899854b01e3314079a47dfb5ea820d746289a979045449d71b8bf93e916f2876",
+            "extract_dir": "$_12_"
+        },
+        "arm64": {
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.47/magnitude-desktop-windows-arm64-0.3.47.exe#/dl.7z",
+            "hash": "9bb703c01e50be2207f16c6a04011940d7d0433130c4ef39dcfee87e0d1af8c6",
+            "extract_dir": "$_12_"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall Magnitude.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "bin": "resources\\magnitude.exe",
+    "shortcuts": [
+        [
+            "Magnitude.exe",
+            "Magnitude"
+        ]
+    ],
+    "checkver": {
+        "script": [
+            "$ErrorActionPreference = 'Stop'",
+            "$release = Invoke-RestMethod 'https://api.github.com/repos/magnitudedev/magnitude/releases/latest'",
+            "$release.tag_name -replace '^@magnitudedev/cli@', ''"
+        ],
+        "regex": "^([\\d.]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%40$version/magnitude-desktop-windows-x64-$version.exe#/dl.7z"
+            },
+            "arm64": {
+                "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%40$version/magnitude-desktop-windows-arm64-$version.exe#/dl.7z"
+            }
+        }
+    }
+}
