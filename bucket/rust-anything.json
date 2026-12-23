@@ -1,14 +1,14 @@
 {
-    "version": "6.3.0",
+    "version": "6.4.0",
     "description": "Rewrites an app in Rust piece by piece, checking each piece against the original's recorded behavior",
     "homepage": "https://github.com/erkamyaman/rust-anything",
     "license": "MIT",
     "suggest": {
         "vcredist": "extras/vcredist2022"
     },
-    "url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.3.0/rust-anything-v6.3.0-x86_64-pc-windows-msvc.zip",
-    "hash": "c1a60bbb511efa023fa69c0c57e152ec4d8e2af5fc6a197b7816de87323075b0",
-    "extract_dir": "rust-anything-v6.3.0-x86_64-pc-windows-msvc",
+    "url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.4.0/rust-anything-v6.4.0-x86_64-pc-windows-msvc.zip",
+    "hash": "4857b17940bcf3fa09f1b84e07ca9cea32a752317b8e150ed71230e04512330b",
+    "extract_dir": "rust-anything-v6.4.0-x86_64-pc-windows-msvc",
     "bin": "rust-anything.exe",
     "checkver": "github",
     "autoupdate": {
