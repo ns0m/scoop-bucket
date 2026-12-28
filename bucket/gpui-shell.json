@@ -1,11 +1,11 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Command-line host for running, checking and bundling JavaScript-extensible GPUI applications",
     "homepage": "https://gpui-kit.com",
     "license": "Apache-2.0",
     "notes": "gpui-shell is the JavaScript extension host shipped by GPUI Kit; its script API is still at milestone M0 and may change.",
-    "url": "https://github.com/longbridge/gpui-kit/releases/download/v1.1.0/gpui-shell-x86_64-pc-windows-msvc.zip",
-    "hash": "05b9f80dff8748f9ced0f0d78ef4430732a2e1761ca20c09d293ff4a2e98d4a0",
+    "url": "https://github.com/longbridge/gpui-kit/releases/download/v1.2.0/gpui-shell-x86_64-pc-windows-msvc.zip",
+    "hash": "e56bb5379ad7ee9bfa73d50b7168c31775a518edd75b33cdbb209f55cde96d88",
     "extract_dir": "gpui-shell-x86_64-pc-windows-msvc",
     "bin": "gpui-shell.exe",
     "checkver": {
