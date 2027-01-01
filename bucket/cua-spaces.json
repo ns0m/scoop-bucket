@@ -1,16 +1,16 @@
 {
-    "version": "0.46.73",
+    "version": "0.46.77",
     "description": "Desktop app that shares your computers with your team and their agents",
     "homepage": "https://cua.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.46.73/cua-spaces-0.46.73-windows-x64-setup.exe#/dl.7z",
-            "hash": "0588010a574dd692a7b0b0b7d170d461683c34a0010b7134dbc21962fd7f54ef"
+            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.46.77/cua-spaces-0.46.77-windows-x64-setup.exe#/dl.7z",
+            "hash": "69f6de2302c0f5863fc948c1826a138506fcf432f5cdfdcf9fbff6c80b5fc234"
         },
         "arm64": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.46.73/cua-spaces-0.46.73-windows-arm64-setup.exe#/dl.7z",
-            "hash": "0b4bdf3355c56e1877c9d2685a7da9bb7c7db366f5c17682f633862f20bcec49"
+            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.46.77/cua-spaces-0.46.77-windows-arm64-setup.exe#/dl.7z",
+            "hash": "2396396afb91550cdff01b897ddf9db7f5e8909084ceba7f9cd14c821f4a4e19"
         }
     },
     "pre_install": [
