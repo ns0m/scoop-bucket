@@ -1,12 +1,12 @@
 {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "description": "Open-source, self-hosted AI image, video, audio and lip-sync studio with 600+ models.",
     "homepage": "https://muapi.ai/open-generative-ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Anil-matcha/Open-Generative-AI/releases/download/v2.1.0/Open.Generative.AI.Setup.2.1.0.exe#/dl.7z",
-            "hash": "35011e3dfdb4040b91d4c1b6745c62f231c1486de48c2a6692477fcb398eede4"
+            "url": "https://github.com/Anil-matcha/Open-Generative-AI/releases/download/v2.2.0/Open.Generative.AI.Setup.2.2.0.exe#/dl.7z",
+            "hash": "c4611e2a8c389f9551bb774fa7ccd70225d0bc1cd1b1e1f8b2d5857803b31892"
         }
     },
     "pre_install": [
