@@ -1,12 +1,12 @@
 {
-    "version": "0.15.1",
+    "version": "0.15.2",
     "description": "Offline Figma MCP server and CLI for coding agents",
     "homepage": "https://figlens.runkids.cc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/runkids/figlens/releases/download/v0.15.1/figlens-0.15.1-x86_64-pc-windows-gnu.zip",
-            "hash": "72be0fe10dd87b269c084dae5735cae7c65477cf3d3db96bfbbe1bae3ed6af9e"
+            "url": "https://github.com/runkids/figlens/releases/download/v0.15.2/figlens-0.15.2-x86_64-pc-windows-gnu.zip",
+            "hash": "f9d8ebfe71b947ac19574ef2200bf4e8eee4cb3bf9ecf4de49cc8fb2297b9c33"
         }
     },
     "bin": "figlens.exe",
