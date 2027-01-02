@@ -1,12 +1,12 @@
 {
-    "version": "2.3.12",
+    "version": "2.3.13",
     "description": "Desktop app for LobeHub super-agents: find, build and collaborate with agent teammates.",
     "homepage": "https://lobehub.com",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-setup.exe#/dl.7z",
-            "hash": "d43c3590d5f145f53d79de512932e86a55c3612f2fc4c040f9e1a0caa8c3a7c0"
+            "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.13/LobeHub-2.3.13-setup.exe#/dl.7z",
+            "hash": "9792883ce32dd40bc77f878b07d274305b97063f1c71c9c2e1428494eed9d1e6"
         }
     },
     "pre_install": [
