@@ -1,18 +1,18 @@
 {
-    "version": "0.3.60",
+    "version": "0.3.61",
     "description": "Desktop app for the Magnitude inference engine that spreads models across your GPU, RAM, and SSD",
     "homepage": "https://magnitude.dev",
     "license": "Apache-2.0",
     "notes": "Desktop app; install instead of the CLI-only 'magnitude-cli' package, not alongside it.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.60/magnitude-desktop-windows-x64-0.3.60.exe#/dl.7z",
-            "hash": "2ab351aaad25ed0d552fbe94e1d857e57a7c1b1c7920338ecef4a704ff41c1f1",
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.61/magnitude-desktop-windows-x64-0.3.61.exe#/dl.7z",
+            "hash": "fde38433fe30892fbea2257ea3a0ebfcad63f9e700026238330d77f2d322396d",
             "extract_dir": "$_12_"
         },
         "arm64": {
-            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.60/magnitude-desktop-windows-arm64-0.3.60.exe#/dl.7z",
-            "hash": "a48a3f2376bdf0bc215ea988385ed91123aa23e94c5f25345e190727bb3181e2",
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.61/magnitude-desktop-windows-arm64-0.3.61.exe#/dl.7z",
+            "hash": "a28c4e61a911f7de2cfb474f71f83d751a107ed5e92a44422e54c97c1fef8206",
             "extract_dir": "$_12_"
         }
     },
