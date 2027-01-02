@@ -1,12 +1,12 @@
 {
-    "version": "0.10.4",
+    "version": "0.11.0",
     "description": "Desktop app for the skillshare CLI",
     "homepage": "https://skillshare.runkids.cc",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/runkids/skillshare-app/releases/download/v0.10.4/skillshare_0.10.4_x64-setup.exe#/dl.7z",
-            "hash": "71e733b6e3d68f350b786a72a870d190980981ae1542b08b6f75cb8113ef77c0"
+            "url": "https://github.com/runkids/skillshare-app/releases/download/v0.11.0/skillshare_0.11.0_x64-setup.exe#/dl.7z",
+            "hash": "99dfab3b2893aaf8c490c3812c002270f0f9af11bcb742ebaf3c5b54d923be48"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
