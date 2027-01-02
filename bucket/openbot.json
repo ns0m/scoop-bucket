@@ -1,5 +1,5 @@
 {
-    "version": "1.4.7",
+    "version": "1.4.9",
     "description": "AI coworkers that each get their own computer: a browser, files and tools, with every action decided before it happens and recorded after.",
     "homepage": "https://open.bot",
     "license": "MIT",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CopilotKit/OpenBot/releases/download/v1.4.7/OpenBot_1.4.7_x64-setup.exe#/dl.7z",
-            "hash": "be034181f92cd5bd80ccbff0f809365dd39fcb4ebafba5d3db5f22e303e310e8"
+            "url": "https://github.com/CopilotKit/OpenBot/releases/download/v1.4.9/OpenBot_1.4.9_x64-setup.exe#/dl.7z",
+            "hash": "4ee85cdf34621f32287960f7c2c15eb85b64ee52f4f627b2797e8e20bf672783"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
