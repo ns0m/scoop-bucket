@@ -1,5 +1,5 @@
 {
-    "version": "4.5.1",
+    "version": "4.6.0",
     "description": "Profile Python, Node, Ruby and other apps, port only their slow functions to Rust with your coding agent, then prove the port matches",
     "homepage": "https://github.com/EL4CTEO/fast-anything",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EL4CTEO/fast-anything/releases/download/v4.5.1/fast-anything-x86_64-pc-windows-msvc.zip",
-            "hash": "c6edf5b8d5f902373e491588871c77a502779ea36d741e4096d0b337f5d4b466"
+            "url": "https://github.com/EL4CTEO/fast-anything/releases/download/v4.6.0/fast-anything-x86_64-pc-windows-msvc.zip",
+            "hash": "7c15805b98efdb5b3acfef40d7a25b8db7f76e692849670ccbc4c26979553bcc"
         }
     },
     "extract_dir": "fast-anything-x86_64-pc-windows-msvc",
