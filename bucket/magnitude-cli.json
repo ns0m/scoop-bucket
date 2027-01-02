@@ -1,17 +1,17 @@
 {
-    "version": "0.3.60",
+    "version": "0.3.61",
     "description": "CLI-only build of the Magnitude inference engine that spreads models across your GPU, RAM, and SSD",
     "homepage": "https://magnitude.dev",
     "license": "Apache-2.0",
     "notes": "Run 'magnitude serve' to start the inference server.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.60/magnitude-cli-only-windows-x64-msvc.tar.gz",
-            "hash": "0000c9e3d7834f339f3ea2e1ccbb1b97f3175be9ca0413c589694b907f5c9168"
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.61/magnitude-cli-only-windows-x64-msvc.tar.gz",
+            "hash": "1778080c89776a249734a079ba373c5f0c1f3cff391ad0e6d39c5c775fdeff36"
         },
         "arm64": {
-            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.60/magnitude-cli-only-windows-arm64-msvc.tar.gz",
-            "hash": "dd992ab82cae3693f596af4cee73ef726dada60b472c00ddbfe540311c4d6151"
+            "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.61/magnitude-cli-only-windows-arm64-msvc.tar.gz",
+            "hash": "ff7de17ed719aa21dca51b646ae1f65739e2f207d66ba15d8a53ac6b440e1aaf"
         }
     },
     "bin": "magnitude.exe",
